@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10101a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #181827;
+    position: sticky;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #a78bfa;
+}
+
+section {
+    padding: 80px 8%;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #10101a, #32205b);
+}
+
+.hero h1 {
+    font-size: 65px;
+    color: #a78bfa;
+    margin: 15px 0;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #8055df;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 20px;
+    width: fit-content;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #222236;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #342750;
+}
+
+.card p {
+    margin: 15px 0;
+}
+
+.card a {
+    color: #bda7ff;
+}
+
+#menu {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #181827;
+}
+
+@media (max-width: 700px) {
+    #menu {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 65px;
+        right: 0;
+        width: 100%;
+        padding: 20px;
+        background: #222236;
+        flex-direction: column;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+}
